@@ -128,7 +128,7 @@ Products I own and run end-to-end — designed, built, deployed and maintained b
 ## 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-- _Most of my recent work is on the production sites above, which live in private repositories._
+- ⬆️ Pushed 1 commit to [Alirewa-VPN](https://github.com/Alirewa/Alirewa-VPN) <sub>· 2 hours ago</sub>
 <!--END_SECTION:activity-->
 
 ---
