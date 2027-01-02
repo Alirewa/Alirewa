@@ -114,12 +114,12 @@ Products I own and run end-to-end — designed, built, deployed and maintained b
 | Project | | Stack | Stars |
 | :--- | :--- | :---: | :---: |
 | **[V2ray-Configs](https://github.com/Alirewa/V2ray-Configs)** · [demo](https://raw.githubusercontent.com/Alirewa/v2ray-configs/main/config.txt) | Free V2Ray / Xray subscription link | `PY` | ⭐ 50 |
+| **[ShopingCart-App](https://github.com/Alirewa/ShopingCart-App)** · [demo](https://alirewa.github.io/ShopingCart-App/) | Shopping cart app | `CSS` | ⭐ 7 |
+| **[NoteApp](https://github.com/Alirewa/NoteApp)** · [demo](https://alirewa.github.io/NoteApp/) | Modular note-taking app | `CSS` | ⭐ 5 |
 | **[Resume-Builder](https://github.com/Alirewa/Resume-Builder)** · [demo](https://alirewa.github.io/Resume-Builder/) | Client-side resume builder for Persian, English &… | `TS` | ⭐ 2 |
 | **[Factor-Builder](https://github.com/Alirewa/Factor-Builder)** · [demo](https://alirewa.github.io/Factor-Builder/) | Free, client-side Persian (Farsi) invoice builder | `TS` | ⭐ 2 |
 | **[watermark-builder](https://github.com/Alirewa/watermark-builder)** · [demo](https://alirewa.github.io/watermark-builder) | Batch image watermarking tool | `TS` | ⭐ 2 |
 | **[dangi-dong](https://github.com/Alirewa/dangi-dong)** · [demo](https://alirewa.github.io/dangi-dong/) | Offline-first PWA for splitting shared expenses… | `TS` | ⭐ 1 |
-| **[persian-ui-kit](https://github.com/Alirewa/persian-ui-kit)** · [demo](https://alirewa.github.io/persian-ui-kit/) | Persian React UI Kit | `TS` | ⭐ 0 |
-| **[EnglishHub-WebApp](https://github.com/Alirewa/EnglishHub-WebApp)** · [demo](https://alirewa.github.io/EnglishHub-WebApp/) | Premium offline-first English learning dashboard… | `TS` | ⭐ 0 |
 | **[kishview](https://github.com/Alirewa/kishview)** · [demo](https://alirewa.github.io/kishview/) | Interactive 3D map, ticket booking & bilingual… | `TS` | ⭐ 0 |
 <!--END_SECTION:projects-->
 
@@ -128,7 +128,12 @@ Products I own and run end-to-end — designed, built, deployed and maintained b
 ## 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-- ⬆️ Pushed 1 commit to [Alirewa-VPN](https://github.com/Alirewa/Alirewa-VPN) <sub>· 2 hours ago</sub>
+- ⬆️ Pushed 1 commit to [Alirewa-VPN-Panel](https://github.com/Alirewa/Alirewa-VPN-Panel) <sub>· 11 hours ago</sub>
+- ⬆️ Pushed 1 commit to [Alirewa-VPN-Client](https://github.com/Alirewa/Alirewa-VPN-Client) <sub>· 14 hours ago</sub>
+- 🌿 Created branch `main` in [Alirewa-VPN-Client](https://github.com/Alirewa/Alirewa-VPN-Client) <sub>· 16 hours ago</sub>
+- ⭐ Starred [Alirewa-VPN-Client](https://github.com/Alirewa/Alirewa-VPN-Client) <sub>· 12 hours ago</sub>
+- ⭐ Starred [Alirewa-VPN-Panel](https://github.com/Alirewa/Alirewa-VPN-Panel) <sub>· 12 hours ago</sub>
+- 🌿 Created branch `panel` in [Alirewa-VPN-Panel](https://github.com/Alirewa/Alirewa-VPN-Panel) <sub>· 23 hours ago</sub>
 <!--END_SECTION:activity-->
 
 ---
